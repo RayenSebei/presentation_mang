@@ -1,5 +1,13 @@
 # Journal des modifications
 
+## Finition et pitch oral — 29 novembre 2026
+
+- Chronomètre visible retiré de l’en-tête ; bouton de notes retiré de la barre inférieure sans toucher à la navigation, aux révélations ni aux transitions.
+- Attribution des intervenants retirée du panneau de notes ; repères techniques accessibles par le raccourci `S`.
+- Script oral français complet ajouté en PDF, avec 15 sections, transitions et durées approximatives.
+- Contrôles visuels et fonctionnels relancés aux trois résolutions de projection.
+- Sélection Porter bornée pendant les transitions rapides entre diapositives.
+
 ## Version finale — 29 novembre 2026
 
 - Révélations progressives sur 15 diapositives, commandes clavier, saut des étapes et progression visible.

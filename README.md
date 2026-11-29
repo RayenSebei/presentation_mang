@@ -1,6 +1,6 @@
 # Parad’Ice — diagnostic managérial
 
-Présentation interactive en français, 15 diapositives, pour le cours **Management des organisations** (ESSAI — Université de Carthage, 2026–2027). Durée indicative : environ 8 min 15 s. Source principale : `Rapport_Management_ParadIce_Final.pdf` fourni par l’utilisateur.
+Présentation interactive en français, 15 diapositives, pour le cours **Management des organisations** (ESSAI — Université de Carthage, 2026–2027). Durée indicative : environ 8 à 9 minutes. Source principale : `Rapport_Management_ParadIce_Final.pdf` fourni par l’utilisateur.
 
 ## Démarrer sous Windows
 
@@ -23,7 +23,11 @@ Extraire entièrement l’archive ZIP, puis double-cliquer sur `START_PRESENTATI
 | `?` | Aide clavier |
 | `Échap` | Fermer un panneau ou quitter le plein écran |
 
-Les boutons en bas de l’écran donnent accès aux actions essentielles. Le compteur `ÉTAPE` suit les révélations ; l’autre compteur suit les diapositives. Les notes indiquent le temps et l’intervenant suggérés.
+Les boutons en bas de l’écran donnent accès aux actions essentielles. Le compteur `ÉTAPE` suit les révélations ; l’autre compteur suit les diapositives. Le chronomètre n’est plus affiché en projection et aucun bouton de notes n’occupe le coin inférieur gauche. Le raccourci `S` reste disponible pour consulter les repères techniques.
+
+## Script oral
+
+`ParadIce_Pitch_Oral_ESSAI.pdf` est le texte complet à dire, diapositive par diapositive, avec une transition et un temps approximatif pour chacune. Il ne répartit pas la parole entre les membres du groupe. Ouvrez-le à part pendant les répétitions ; il n’est pas nécessaire à la projection hors connexion.
 
 ## Exactitude et statut des données
 
@@ -44,4 +48,4 @@ npm run preview
 
 `src/presentationData.ts` contient le déroulé, les notes et les sources. `src/navigation.ts` gère les étapes. `src/Slides.tsx` contient les vues et `src/diagrams/` les schémas. `src/App.tsx` gère l’interface. `src/style.css` et `src/enhancements.css` règlent la mise en page.
 
-Voir `QA_CHECKLIST.md` et `CHANGELOG.md`.
+Voir `QA_CHECKLIST.md` et `CHANGELOG.md`. Le script PDF est régénérable sous Windows avec Python et ReportLab : `python scripts/generate_pitch.py`.

@@ -15,7 +15,9 @@ const paths=['M 295 125 Q 385 150 430 215','M 295 375 Q 385 350 430 285','M 705 
 export default function Porter(){
   const {step,paused,reduced}=useReveal();
   const [selected,setSelected]=useState(4);
-  useEffect(()=>{if(step>0)setSelected(step-1)},[step]);
+  // The exiting slide can briefly receive the next slide's reveal step.
+  // Keep the force selection within Porter's four outer nodes.
+  useEffect(()=>{if(step>0)setSelected(Math.min(step-1,3))},[step]);
   useEffect(()=>{
     const key=(event:KeyboardEvent)=>{if(/^[1-5]$/.test(event.key))setSelected(Number(event.key)-1)};
     window.addEventListener('keydown',key);

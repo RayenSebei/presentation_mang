@@ -13,6 +13,9 @@
 | Dépendances réseau pendant la projection | Aucune requête externe observée |
 | Retour à une diapositive et navigation rapide | États d’étape cohérents après retour ; douze pressions rapides traitées |
 | Focus des panneaux | Focus placé sur « Fermer » puis rendu au bouton d’ouverture |
+| Chronomètre dans l’en-tête | Supprimé ; seul le titre de la présentation reste visible |
+| Bouton de notes en bas à gauche | Supprimé ; aucune place vide réservée |
+| Script oral PDF | 15 diapositives et 15 transitions, six pages A4, sans attribution individuelle ; rendu contrôlé |
 
 Les 45 captures de projection sont livrées dans une archive séparée. Elles montrent chaque diapositive après la dernière révélation.
 

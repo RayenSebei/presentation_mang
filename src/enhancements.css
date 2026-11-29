@@ -6,7 +6,8 @@
 @keyframes headline-mask{from{clip-path:inset(0 100% 0 0);opacity:.65;transform:translateY(10px)}to{clip-path:inset(0 0 0 0);opacity:1;transform:translateY(0)}}
 .opening-art{transform:translate3d(var(--parallax-x,0px),var(--parallax-y,0px),0) scale(1.045);transition:transform .65s ease-out;animation:photo-reveal 1.05s cubic-bezier(.22,.61,.36,1) both}
 @keyframes photo-reveal{from{clip-path:inset(0 0 100% 0);opacity:.6}to{clip-path:inset(0 0 0 0);opacity:1}}
-.deck-bottom .reveal-counter{color:inherit;font-size:11px;font-weight:700;letter-spacing:.13em;margin-left:1.3vw;white-space:nowrap}
+.deck-top{justify-content:flex-start}
+.deck-bottom .reveal-counter{color:inherit;font-size:11px;font-weight:700;letter-spacing:.13em;margin-left:1.1vw;white-space:nowrap}
 .deck-bottom .slide-counter{margin-left:auto}
 .deck.paused .slide *,.deck.paused .slide *::before,.deck.paused .slide *::after{animation-play-state:paused!important}
 .overview-grid button{transition:background .25s,border-color .25s,transform .25s}.overview-grid button:hover,.overview-grid button.current{transform:translateY(-3px)}

@@ -1,5 +1,5 @@
 import {useCallback,useEffect,useReducer,useRef,useState} from 'react';
-import {ArrowLeft,ArrowRight,BookOpen,Clock3,Expand,HelpCircle,LayoutGrid,Pause,Play,SkipForward,StickyNote,X} from 'lucide-react';
+import {ArrowLeft,ArrowRight,BookOpen,Expand,HelpCircle,LayoutGrid,Pause,Play,SkipForward,X} from 'lucide-react';
 import {AnimatePresence,motion,useReducedMotion} from 'motion/react';
 import SlideView from './Slides';
 import {references,slides} from './content';
@@ -123,10 +123,9 @@ export default function App(){
       </AnimatePresence>
     </RevealContext.Provider>
     <div className="deck-progress" aria-hidden="true"><span style={{width:`${progress}%`}}/></div>
-    <div className="deck-top"><span>PARAD’ICE <i/> MANAGEMENT DES ORGANISATIONS</span><div><Clock3 size={13}/>{elapsed}</div></div>
+    <div className="deck-top"><span>PARAD’ICE <i/> MANAGEMENT DES ORGANISATIONS</span></div>
     <div className="deck-bottom">
       <button aria-label="Vue d’ensemble" title="Vue d’ensemble (O)" onClick={()=>openOverlay('overview')}><LayoutGrid size={17}/></button>
-      <button aria-label="Notes" title="Notes (S)" onClick={()=>openOverlay('notes')}><StickyNote size={17}/></button>
       <span className="reveal-counter" aria-label={`Étape ${step} sur ${lastStep}`}>ÉTAPE {String(step).padStart(2,'0')} / {String(lastStep).padStart(2,'0')}</span>
       <span className="slide-counter">{String(index+1).padStart(2,'0')} <i/> {String(slides.length).padStart(2,'0')}</span>
       <button aria-label="Étape précédente" disabled={index===0&&step===0} onClick={()=>dispatch({type:'previous'})}><ArrowLeft size={18}/></button>
@@ -140,7 +139,7 @@ export default function App(){
       <div className="overlay-panel">
         <div className="overlay-header"><span>{overlay==='overview'?'Vue d’ensemble':overlay==='notes'?'Notes du présentateur':overlay==='help'?'Raccourcis clavier':'Sources & références'}</span><button aria-label="Fermer" onClick={closeOverlay}><X size={22}/></button></div>
         {overlay==='overview'&&<div className="overview-grid">{slides.map((slide,i)=><button data-overview-index={i} key={slide.title} onClick={()=>jump(i)} className={i===overviewSelection?'current':''}><span>{String(i+1).padStart(2,'0')}</span><b>{slide.title}</b><small>{slide.section}</small></button>)}</div>}
-        {overlay==='notes'&&<div className="notes-body"><div><span className="eyebrow">DIAPOSITIVE {String(index+1).padStart(2,'0')} · {slides[index].section}</span><h2>{slides[index].title}</h2><p>{slides[index].note}</p><h3>Déroulé</h3><ol>{slides[index].reveals.map((cue,i)=><li key={cue} className={i+1===step?'active':''}>{cue}</li>)}</ol></div><aside><b>Intervenant·e</b><span>{slides[index].speaker}</span><b>Temps suggéré</b><span>{slides[index].time}</span><b>Temps écoulé</b><span>{elapsed}</span><b>Étape affichée</b><span>{step} / {lastStep}</span></aside></div>}
+        {overlay==='notes'&&<div className="notes-body"><div><span className="eyebrow">DIAPOSITIVE {String(index+1).padStart(2,'0')} · {slides[index].section}</span><h2>{slides[index].title}</h2><p>{slides[index].note}</p><h3>Déroulé</h3><ol>{slides[index].reveals.map((cue,i)=><li key={cue} className={i+1===step?'active':''}>{cue}</li>)}</ol></div><aside><b>Temps suggéré</b><span>{slides[index].time}</span><b>Temps écoulé</b><span>{elapsed}</span><b>Étape affichée</b><span>{step} / {lastStep}</span></aside></div>}
         {overlay==='help'&&<div className="help-grid">{shortcuts.map(([key,desc])=><div key={key}><kbd>{key}</kbd><span>{desc}</span></div>)}<button className="pause-button" onClick={()=>setPaused(v=>!v)}>{paused?<Play size={16}/>:<Pause size={16}/>} {paused?'Reprendre les animations':'Mettre les animations en pause'}</button></div>}
         {overlay==='references'&&<div className="reference-list">{references.map(ref=><div key={ref.id}><BookOpen size={18}/><b>{ref.id}</b><span><strong>{ref.title}</strong><small>{ref.organization} · {ref.date}</small></span>{ref.url&&<a href={ref.url} target="_blank" rel="noopener noreferrer" aria-label={`Ouvrir ${ref.title}`}>Ouvrir la source</a>}</div>)}<p>Les codes S01–S17 correspondent aux références du rapport fourni. Les liens nécessitent une connexion ; la présentation elle-même fonctionne hors ligne.</p></div>}
       </div>
