@@ -2,7 +2,9 @@
 
 ## Version PowerPoint pour l’oral
 
-`ParadIce_Management_10_diapositives.pptx` est la version finale demandée pour l’oral : **10 diapositives, format 16:9, 9 min 20 s**, avec notes de l’orateur pour Rayen, Nadhir, Nassim, Eya et Nour. Elle reprend les données et limites du rapport final de 15 pages. Les visuels et les schémas sont intégrés au fichier.
+`ParadIce_Management_10_diapositives_FINAL.pptx` est la version finale demandée pour l’oral : **10 diapositives, format 16:9, 9 min 20 s**, avec des notes sans attribution nominative. Elle reprend les données et limites du rapport final de 15 pages. Les visuels et schémas restent intégrés et modifiables. `ParadIce_Management_10_diapositives_PREVIEW.pdf` permet de vérifier le rendu des dix diapositives.
+
+La version `ParadIce_Management_10_diapositives.pptx` est conservée comme étape antérieure. La version finale développe les six facteurs PESTEL, précise les faiblesses potentielles du SWOT, sépare fonctions spécialisées et conseil staff, masque tout compte personnel dans l’illustration de l’application et conclut par les quatre fonctions du management.
 
 La présentation interactive ci-dessous reste disponible comme version antérieure du projet.
 
