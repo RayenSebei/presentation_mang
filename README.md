@@ -1,5 +1,11 @@
 # Parad’Ice — diagnostic managérial
 
+## Version PowerPoint pour l’oral
+
+`ParadIce_Management_10_diapositives.pptx` est la version finale demandée pour l’oral : **10 diapositives, format 16:9, 9 min 20 s**, avec notes de l’orateur pour Rayen, Nadhir, Nassim, Eya et Nour. Elle reprend les données et limites du rapport final de 15 pages. Les visuels et les schémas sont intégrés au fichier.
+
+La présentation interactive ci-dessous reste disponible comme version antérieure du projet.
+
 Présentation interactive en français, 15 diapositives, pour le cours **Management des organisations** (ESSAI — Université de Carthage, 2026–2027). Durée indicative : environ 8 à 9 minutes. Source principale : `Rapport_Management_ParadIce_Final.pdf` fourni par l’utilisateur.
 
 ## Démarrer sous Windows
